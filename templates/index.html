@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Analyzer Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Job Analyzer <span class="highlight">Pro</span></h1>
+            <p>Discover your perfect role based on your unique skillset.</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <div class="input-wrapper">
+                    <input type="text" id="skill-input" placeholder="Enter a skill (e.g., Python, SQL) and press Enter">
+                    <button id="analyze-btn">Analyze Profile</button>
+                </div>
+                <div id="skills-list" class="skills-list">
+                    <!-- Skills will be added here -->
+                </div>
+            </section>
+
+            <section id="results-section" class="results-section hidden">
+                <h2>Matching Roles</h2>
+                <div id="results-container" class="results-grid">
+                    <!-- Results will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
