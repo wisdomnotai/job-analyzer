@@ -5,3 +5,5 @@
 ## uhm, it was built by wisdom alawode
 
 ## Enjoy it, also dont forget to contribute also
+
+## Also you can hire me for data science roles
