@@ -4,4 +4,4 @@
 
 ## uhm, it was built by wisdom alawode
 
-## Enjoy it also
+## Enjoy it, also dont forget to contribute also
